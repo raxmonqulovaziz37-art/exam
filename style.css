@@ -1,0 +1,59 @@
+h1{
+    text-align: center;
+ background-color: rgb(185, 163, 205);
+ border-radius: 15px;
+}
+
+.text{
+    background-color: yellow;
+}
+img{
+    width: 400px;
+}
+
+
+
+p{
+    text-align: center;
+    background-color: yellow;
+}
+.name{
+    width: 150;
+    background-color: white;
+}
+
+
+
+input{
+    width: 350px ;
+}
+.boote{
+    background-color: white;
+
+}
+
+
+
+
+.rudeus{
+    width: 20;
+    background-color: white;
+    text-align: start;
+}
+
+
+
+.salom{
+background-color: red;
+    3
+
+}
+
+
+.hayr{
+    background-color: blue;
+}
+
+.getla{
+    background-color: green;
+}
